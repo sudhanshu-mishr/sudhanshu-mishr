@@ -1,19 +1,23 @@
 <div align="center">
-  <img src="assets/banner.svg" width="100%" alt="Sudhanshu Mishra — AI, VLSI and software engineering" />
+  <img src="https://raw.githubusercontent.com/sudhanshu-mishr/sudhanshu-mishr/main/assets/banner.svg" width="100%" alt="Sudhanshu Mishra — AI, VLSI and software engineering" />
 </div>
 
-<br />
+# Sudhanshu Mishra
+
+**VLSI student · AI systems · Hardware and software engineering**
+
+Exploring the intersection of silicon, software and intelligence.
 
 ### 01 / Selected work
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://sara-hinglish-studio.vercel.app/"><img src="assets/sara.svg" width="100%" alt="SARA AI — Roman Hinglish speech recognition" /></a><br/><sub>Speech recognition · Hinglish · AI</sub></td>
-<td width="50%" valign="top"><a href="https://github.com/sudhanshu-mishr/mindgap"><img src="assets/mindgap.svg" width="100%" alt="MINDGAP — AI &amp; human cognition research" /></a><br/><sub>Human cognition · Research · AI</sub></td>
+<td width="50%" valign="top"><a href="https://sara-hinglish-studio.vercel.app/"><img src="https://raw.githubusercontent.com/sudhanshu-mishr/sudhanshu-mishr/main/assets/sara.svg" width="100%" alt="SARA AI — Roman Hinglish speech recognition" /></a><br/><sub>Speech recognition · Hinglish · AI</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/sudhanshu-mishr/mindgap"><img src="https://raw.githubusercontent.com/sudhanshu-mishr/sudhanshu-mishr/main/assets/mindgap.svg" width="100%" alt="MINDGAP — AI &amp; human cognition research" /></a><br/><sub>Human cognition · Research · AI</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/sudhanshu-mishr/xyndra"><img src="assets/xyndra.svg" width="100%" alt="XYNDRA — Personalized AI reply assistant" /></a><br/><sub>Personalization · Local LLMs · Software</sub></td>
-<td width="50%" valign="top"><a href="https://github.com/sudhanshu-mishr/roastme"><img src="assets/roastme.svg" width="100%" alt="ROAST.ME — A playful roast generator" /></a><br/><sub>Next.js · TypeScript · Creative coding</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/sudhanshu-mishr/xyndra"><img src="https://raw.githubusercontent.com/sudhanshu-mishr/sudhanshu-mishr/main/assets/xyndra.svg" width="100%" alt="XYNDRA — Personalized AI reply assistant" /></a><br/><sub>Personalization · Local LLMs · Software</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/sudhanshu-mishr/roastme"><img src="https://raw.githubusercontent.com/sudhanshu-mishr/sudhanshu-mishr/main/assets/roastme.svg" width="100%" alt="ROAST.ME — A playful roast generator" /></a><br/><sub>Next.js · TypeScript · Creative coding</sub></td>
 </tr>
 </table>
 
